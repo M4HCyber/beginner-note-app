@@ -1,0 +1,102 @@
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat";
+}
+
+header {
+  background-color: #52a78e;
+  padding: 20px;
+  color: #fafafa;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.205);
+}
+
+.notes {
+  /* display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px; */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 40px;
+  padding: 40px;
+}
+
+.note,
+form {
+  background-color: #52a78e;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.205);
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+}
+
+footer p {
+  text-align: center;
+  color: #52a78e;
+}
+
+form {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 30%;
+  margin: 20px auto;
+}
+
+form input,
+textarea {
+  background-color: transparent;
+  color: #fafafa;
+  padding: 10px;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 1.2rem;
+}
+
+:is(input, textarea)::placeholder {
+  color: #fafafa;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+}
+.button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  font-size: 2rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.btn {
+  background-color: transparent;
+  color: #fafafa;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+:is(.button, .btn):hover {
+  opacity: 0.8;
+}
+
+@media screen and (max-width: 1300px) {
+  form {
+    width: 70%;
+  }
+}
